@@ -1,0 +1,310 @@
+﻿EventID,ComputerName,RecordNumber,TaskCategory,Message,Description
+4703,we5878srv.waynecorpinc.local,544375,Authorization Policy Change,"A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we5878srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we5878srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x3b8
+	Process Name:		C:\Windows\System32\svchost.exe
+
+Enabled Privileges:
+			SeAssignPrimaryTokenPrivilege
+			SeIncreaseQuotaPrivilege
+			SeSecurityPrivilege
+			SeTakeOwnershipPrivilege
+			SeLoadDriverPrivilege
+			SeSystemtimePrivilege
+			SeBackupPrivilege
+			SeRestorePrivilege
+			SeShutdownPrivilege
+			SeSystemEnvironmentPrivilege
+			SeUndockPrivilege
+			SeManageVolumePrivilege
+
+Disabled Privileges:
+			-",Изменение прав пользователя
+4703,we3997srv.waynecorpinc.local,529077,Authorization Policy Change,"A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we3997srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we3997srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x15c4
+	Process Name:		C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+
+Enabled Privileges:
+			SeSecurityPrivilege
+
+Disabled Privileges:
+			-",Изменение прав пользователя
+4703,we9269srv.waynecorpinc.local,527744,Authorization Policy Change,"A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we9269srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we9269srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x15c4
+	Process Name:		C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+
+Enabled Privileges:
+			SeSecurityPrivilege
+
+Disabled Privileges:
+			-",Изменение прав пользователя
+4703,we1662srv.waynecorpinc.local,530569,Authorization Policy Change,"A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we1662srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we1662srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x15c4
+	Process Name:		C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+
+Enabled Privileges:
+			SeSecurityPrivilege
+
+Disabled Privileges:
+			-",Изменение прав пользователя
+4703,we9390srv.waynecorpinc.local,529078,Authorization Policy Change,"A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we9390srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we9390srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x15c4
+	Process Name:		C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+
+Enabled Privileges:
+			SeSecurityPrivilege
+
+Disabled Privileges:
+			-",Изменение прав пользователя
+4703,we9390srv.waynecorpinc.local,533823,Authorization Policy Change,"A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we9390srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we9390srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x15c4
+	Process Name:		C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+
+Enabled Privileges:
+			SeSecurityPrivilege
+
+Disabled Privileges:
+			-",Изменение прав пользователя
+4703,we8018srv.waynecorpinc.local,544952,Authorization Policy Change,"A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we8018srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we8018srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x3b8
+	Process Name:		C:\Windows\System32\svchost.exe
+
+Enabled Privileges:
+			SeAssignPrimaryTokenPrivilege
+			SeIncreaseQuotaPrivilege
+			SeSecurityPrivilege
+			SeTakeOwnershipPrivilege
+			SeLoadDriverPrivilege
+			SeSystemtimePrivilege
+			SeBackupPrivilege
+			SeRestorePrivilege
+			SeShutdownPrivilege
+			SeSystemEnvironmentPrivilege
+			SeUndockPrivilege
+			SeManageVolumePrivilege
+
+Disabled Privileges:
+			-",Изменение прав пользователя
+4703,we7075srv.waynecorpinc.local,529551,Authorization Policy Change,"A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we7075srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we7075srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x15c4
+	Process Name:		C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+
+Enabled Privileges:
+			SeSecurityPrivilege
+
+Disabled Privileges:
+			-",Изменение прав пользователя
+4703,we4837srv.waynecorpinc.local,543971,Authorization Policy Change,"A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we4837srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we4837srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x3b8
+	Process Name:		C:\Windows\System32\svchost.exe
+
+Enabled Privileges:
+			SeAssignPrimaryTokenPrivilege
+			SeIncreaseQuotaPrivilege
+			SeSecurityPrivilege
+			SeTakeOwnershipPrivilege
+			SeLoadDriverPrivilege
+			SeSystemtimePrivilege
+			SeBackupPrivilege
+			SeRestorePrivilege
+			SeShutdownPrivilege
+			SeSystemEnvironmentPrivilege
+			SeUndockPrivilege
+			SeManageVolumePrivilege
+
+Disabled Privileges:
+			-",Изменение прав пользователя
+4703,we1159srv.waynecorpinc.local,531483,Authorization Policy Change,"A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we1159srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we1159srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x15c4
+	Process Name:		C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+
+Enabled Privileges:
+			SeSecurityPrivilege
+
+Disabled Privileges:
+			-",Изменение прав пользователя
+4703,we8670srv.waynecorpinc.local,530488,Authorization Policy Change,"A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we8670srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we8670srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x15c4
+	Process Name:		C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+
+Enabled Privileges:
+			SeSecurityPrivilege
+
+Disabled Privileges:
+			-",Изменение прав пользователя
+4703,we7887srv.waynecorpinc.local,542497,Authorization Policy Change,"A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we7887srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we7887srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x15c4
+	Process Name:		C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+
+Enabled Privileges:
+			SeSecurityPrivilege
+
+Disabled Privileges:
+			-",Изменение прав пользователя

@@ -1,0 +1,4 @@
+﻿ComputerName,RecordNumber,QueryName,QueryType,ClientIP,ResponseCode,SuspiciousReason
+we3436srv.waynecorpinc.local,50001,google.com,A,192.168.1.25,NOERROR,
+wkstn01.waynecorpinc.local,50002,ajd92jd9d.com,A,192.168.1.77,NOERROR,Возможное сгенерированное имя
+wkstn02.waynecorpinc.local,50003,c2.maliciousdomain.com,A,192.168.1.88,NOERROR,Возможный признак C2
